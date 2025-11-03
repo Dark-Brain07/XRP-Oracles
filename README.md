@@ -67,4 +67,4 @@ Logging is done with [winston](https://github.com/winstonjs/winston) and uses ro
 ## Theory
 The basic non insentivized modle is leveraged here. Trust of oracles and their data provided, is one of the core issues with orcles, once many exist. Running an oracle service is not free, its pay to play. Rough cost is 60 * 24 * 30 * 10 / 1000000 = 0.432 XRP per month pushing 1 price feed every 1 min. 
 
-TODO more writeup here.
+TODO more writeup here."### Note from contributor\nImproved documentation for new contributors." 
